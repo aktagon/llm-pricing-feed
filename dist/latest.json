@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "data_version": "2026-11-27",
+  "data_version": "2026-11-30",
   "currency": "USD",
   "unit": "per_million_tokens",
   "models": [
@@ -2344,10 +2344,10 @@
         "audio"
       ],
       "input": 0.1,
-      "output": 0.4,
+      "output": 0.3,
       "context_window": 32768,
       "effective_date_kind": "published",
-      "observed_at": "2026-11-04T14:29:08.802Z"
+      "observed_at": "2026-11-30T19:07:15.707Z"
     },
     {
       "id": "mistral/pixtral-12b",
@@ -2448,10 +2448,10 @@
         "audio"
       ],
       "input": 0.1,
-      "output": 0.4,
+      "output": 0.3,
       "context_window": 32768,
       "effective_date_kind": "published",
-      "observed_at": "2026-11-04T14:29:08.802Z"
+      "observed_at": "2026-11-30T19:07:15.707Z"
     },
     {
       "id": "mistral/mistral-embed",
