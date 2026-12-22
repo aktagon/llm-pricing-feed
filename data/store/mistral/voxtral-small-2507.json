@@ -63,5 +63,30 @@
       "effective_date_kind": "published"
     },
     "first_observed_at": "2026-11-30T19:07:15.707Z"
+  },
+  {
+    "key": "mistral/voxtral-small-2507",
+    "digest": "65bad8e943d7a892",
+    "record": {
+      "id": "mistral/voxtral-small-2507",
+      "provider": "mistral",
+      "model": "voxtral-small-2507",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2025-07-15",
+      "source_url": "https://models.dev/api.json",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": 0.01,
+      "context_window": 32768,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2026-12-22T13:57:12.537Z"
   }
 ]

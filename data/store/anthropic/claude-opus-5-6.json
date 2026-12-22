@@ -1,0 +1,24 @@
+[
+  {
+    "key": "anthropic/claude-opus-5-6",
+    "digest": "2315d2e10dc5052f",
+    "record": {
+      "id": "anthropic/claude-opus-5-6",
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2026-12-21",
+      "source_url": "https://models.dev/api.json",
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "cache_write_5m": 5,
+      "context_window": 1000000,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2026-12-22T13:57:12.537Z"
+  }
+]

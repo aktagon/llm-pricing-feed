@@ -1,0 +1,23 @@
+[
+  {
+    "key": "fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+    "digest": "67a67b81c7f7b633",
+    "record": {
+      "id": "fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "provider": "fireworks-ai",
+      "model": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2026-06-04",
+      "source_url": "https://models.dev/api.json",
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.06,
+      "context_window": 262144,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2026-12-22T13:57:12.537Z"
+  }
+]

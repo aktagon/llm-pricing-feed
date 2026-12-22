@@ -1,0 +1,23 @@
+[
+  {
+    "key": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+    "digest": "72289af0c9bab5b3",
+    "record": {
+      "id": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+      "provider": "fireworks-ai",
+      "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2026-12-14",
+      "source_url": "https://models.dev/api.json",
+      "input": 0.1875,
+      "output": 0.75,
+      "cache_read": 0.00375,
+      "context_window": 1048576,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2026-12-22T13:57:12.537Z"
+  }
+]
