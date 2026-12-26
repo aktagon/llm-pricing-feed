@@ -1,0 +1,23 @@
+[
+  {
+    "key": "fireworks-ai/accounts/fireworks/models/hy4p1-flash",
+    "digest": "8e5e266d331b8e99",
+    "record": {
+      "id": "fireworks-ai/accounts/fireworks/models/hy4p1-flash",
+      "provider": "fireworks-ai",
+      "model": "accounts/fireworks/models/hy4p1-flash",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2026-12-24",
+      "source_url": "https://models.dev/api.json",
+      "input": 0.07,
+      "output": 0.281,
+      "cache_read": 0.003,
+      "context_window": 524283,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2026-12-26T12:58:41.428Z"
+  }
+]
