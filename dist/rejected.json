@@ -1,13 +1,13 @@
 {
-  "observed_at": "2026-12-26T12:58:41.428Z",
-  "snapshot_date": "2026-12-26",
+  "observed_at": "2026-12-27T13:12:11.135Z",
+  "snapshot_date": "2026-12-27",
   "ingest_rejected_count": 2,
   "quarantined_count": 134,
   "ingest_rejections": [
     {
       "source": "models_dev",
       "provider": "mistral",
-      "model": "voxtral-mini-tts-latest",
+      "model": "voxtral-mini-latest",
       "error": {
         "kind": "MissingMediaRate",
         "model_kind": "audio"
@@ -16,7 +16,7 @@
     {
       "source": "models_dev",
       "provider": "mistral",
-      "model": "voxtral-mini-latest",
+      "model": "voxtral-mini-tts-latest",
       "error": {
         "kind": "MissingMediaRate",
         "model_kind": "audio"
@@ -831,6 +831,20 @@
   ],
   "curated_drift": [
     {
+      "id": "google/gemini-3-pro-image",
+      "field": "image_output",
+      "curated": 120,
+      "other": 12,
+      "other_source": "models_dev"
+    },
+    {
+      "id": "google/gemini-3.1-flash-image",
+      "field": "image_output",
+      "curated": 60,
+      "other": 3,
+      "other_source": "models_dev"
+    },
+    {
       "id": "google/gemini-3.1-flash-lite-image",
       "field": "image_output",
       "curated": 30,
@@ -842,20 +856,6 @@
       "field": "image_output",
       "curated": 30,
       "other": 2.5,
-      "other_source": "models_dev"
-    },
-    {
-      "id": "google/gemini-3.1-flash-image",
-      "field": "image_output",
-      "curated": 60,
-      "other": 3,
-      "other_source": "models_dev"
-    },
-    {
-      "id": "google/gemini-3-pro-image",
-      "field": "image_output",
-      "curated": 120,
-      "other": 12,
       "other_source": "models_dev"
     }
   ]
