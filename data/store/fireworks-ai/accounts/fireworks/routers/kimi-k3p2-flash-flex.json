@@ -1,0 +1,23 @@
+[
+  {
+    "key": "fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-flex",
+    "digest": "1fc59a4f6fe82017",
+    "record": {
+      "id": "fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-flex",
+      "provider": "fireworks-ai",
+      "model": "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+      "kind": "chat",
+      "output_modalities": [
+        "text"
+      ],
+      "effective_date": "2026-12-22",
+      "source_url": "https://models.dev/api.json",
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0,
+      "context_window": 1048573,
+      "effective_date_kind": "published"
+    },
+    "first_observed_at": "2027-01-01T14:55:23.905Z"
+  }
+]
