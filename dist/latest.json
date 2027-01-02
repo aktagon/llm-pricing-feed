@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "data_version": "2027-01-01",
+  "data_version": "2027-01-02",
   "currency": "USD",
   "unit": "per_million_tokens",
   "models": [
@@ -4984,10 +4984,10 @@
       "source_url": "https://models.dev/api.json",
       "input": 0.15,
       "output": 0.6,
-      "cache_read": 0,
+      "cache_read": 0.003,
       "context_window": 1048573,
       "effective_date_kind": "published",
-      "observed_at": "2027-01-01T14:55:23.905Z"
+      "observed_at": "2027-01-02T13:39:26.184Z"
     },
     {
       "id": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flex",
